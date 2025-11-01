@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynchronous functions</title>
+</head>
+<body>
+    <h1>Asynchronous functions in JavaScript</h1>
+    <p>We will creat a function that is dependent on an asynchronous functions result and can handle this by using async and await in JS</p>
+    <h2 id="demo1"></h2>
+    <script>
+       async function add(a, b) {
+            var sum = await a * b
+            printdata(sum)
+        }
+        function printdata(data) {
+            document.getElementById("demo1").innerHTML = "the product is " + data
+        }
+        add(20,10);
+    </script>
+</body>
+</html>
